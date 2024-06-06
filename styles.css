@@ -1,0 +1,235 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+nav {
+  position: fixed;
+}
+
+.navItems li {
+  font-size: 20px;
+}
+
+.navItems li:hover {
+  text-decoration: underline;
+}
+
+
+
+#landing_page {
+  width: 100%;
+  height: 580px;
+  margin-top: 0px;
+  background-color: #827970;
+  display: flex;
+  justify-content: center;
+}
+
+.ManImg {
+  height: 80%;
+  filter: drop-shadow(10px 0px 5px rgba(0, 0, 0, 0.5));
+ margin-top: 11%;
+}
+
+.HelloBox {
+  position: absolute;
+  color: #f8c794;
+  padding-bottom: 200px;
+  justify-content: center;
+  top: 15%;
+  font-size: 8vw;
+  font-family: "Artifika", serif;
+}
+
+.TextBox2 {
+  position: absolute;
+  color: antiquewhite;
+  padding-bottom: 180px;
+  left: 325px;
+  top: 450px;
+  bottom: 0px;
+  font-size: 80px;
+  font-family: "Artifika", serif;
+}
+
+.alert {
+  margin: 0px;
+  font-size: large;
+}
+
+.AboutMe {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  background-color: #eadbc8;
+  border-top: #a67b5b 10px solid;
+  border-bottom: #a67b5b 10px solid;
+}
+
+.AboutMeBanner {
+  position: absolute;
+  right: 0px;
+  left: 310px;
+  bottom: 180px;
+}
+
+.AbtHeading {
+  display: inline;
+  position: absolute;
+  text-align: center;
+  padding: 5px;
+  top: 50px;
+  left: 460px;
+  font-size: 6vw;
+  font-family: "Sedan SC", serif;
+  color: #6f4e37;
+}
+
+.AbtText {
+  font-size: 30px;
+  width: 80%;
+  margin: 16% 60% 20% 10%;
+  font-family: "Monospace", serif;
+  color: #6c3428;
+}
+
+.AbtMe {
+  margin-top: 100px;
+  padding: 20px;
+  /* background-color: white; */
+  border-radius: 25px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.AbtMeLink {
+  color: #6c3428;
+}
+
+.AbtMeLink:hover {
+  filter: drop-shadow(0px 0px 15px #ff0000);
+}
+
+.Skills {
+  height: 520px;
+  width: 100%;
+  background-color: #FFE0B5;
+  position: relative;
+}
+
+.Skills h2{
+  position: absolute;
+  left: 40%;
+  margin-top: 50px;
+  font-size: 5vw;
+  font-family: "Sedan SC", serif;
+  color: #803D3B;
+}
+
+.Map{
+  position: absolute;
+  height: 440px;
+  top: 100px;
+  right: 730px;
+}
+
+.Line{
+  position: absolute;
+  height: 420px;
+  width: 600px;
+  top: 98px;
+  left: 660px;
+}
+
+.Skills-Banner{
+  position: absolute;
+  height: 300px;
+  right: 0px;
+  left: 360px;
+  bottom: 270px;
+}
+
+.Skills-Progress-Div{
+  width: 50%;
+  position: absolute;
+  top: 44%;
+  left: 30%;
+}
+
+.progress{
+  height: 30px;
+  font-family: "Monospace", serif;
+  background-color: #FFF3C7;
+  border: 3px solid #FFF3C7;
+}
+/* 9A3B3B */
+.Skills-Bar-Adjustments{
+  padding-bottom: 20px;
+}
+
+.progress-bar{
+  color: #FFF3C7;
+  font-size: large;
+  background-color: #C08261;
+}
+
+.Webdev{
+  width: 75%;
+}
+
+.Gamedev{
+  width: 45%;
+}
+
+.DSA{
+  width: 35%;
+}
+
+.Marketing{
+  width: 65%;
+}
+
+.footerClass{
+  height: 150px;
+  width: 100%;
+  padding-top: 20px;
+  text-align: center;
+  font-family: "Artifika", serif;
+}
+
+.Instagram {
+  margin-top: 20px;
+  height: 30px;
+  width: 30px;
+  border-radius: 5px;
+}
+
+.Linkedin {
+  margin-top: 20px;
+  margin-left: 10px;
+  height: 30px;
+  width: 30px;
+  border-radius: 5px;
+}
+
+.Mail {
+  margin-top: 20px;
+  margin-left: 10px;
+  height: 30px;
+  width: 30px;
+  border-radius: 5px;
+}
+
+.Linktree {
+  margin-top: 20px;
+  margin-left: 10px;
+  height: 30px;
+  width: 30px;
+  border-radius: 5px;
+}
+
+.media:hover {
+  box-shadow: 2px 2px #fdf0d1;
+}
